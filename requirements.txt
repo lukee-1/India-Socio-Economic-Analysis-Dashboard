@@ -1,0 +1,13 @@
+pandas
+numpy
+plotly
+dash
+dash-bootstrap-components
+requests
+beautifulsoup4
+scikit-learn
+seaborn
+matplotlib
+jupyter
+openpyxl
+python-dotenv
